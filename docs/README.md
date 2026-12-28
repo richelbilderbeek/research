@@ -27,5 +27,5 @@ On this website:
 - [Other writing](other_writing.md): blog posts about my research
 
 Related websites are
-[Talks and papers](https://richelbilderbeek.github.io/talks_and_papers/)
+[Talks and other writing](https://richelbilderbeek.github.io/talks_and_papers/)
 and [Teaching](https://richelbilderbeek.github.io/teaching/).

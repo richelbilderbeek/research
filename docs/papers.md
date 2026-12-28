@@ -4,6 +4,19 @@ Per category, the newest items are at the top.
 
 ## Peer-reviewed papers
 
+### The affective paradox in populist online communities (2026)
+
+Söderström, Holdo, Junman & Bilderbeek (2026).
+The affective paradox in populist online communities:
+Emotional capital and emotional liability.
+International Journal of Comparative Sociology.
+
+My contribution to `[Söderström et al., 2026]`:
+inferring the age, gender and type of Twitter/X profiles.
+
+- [Paper](https://doi.org/10.1177/00207152261484401)
+- [GitHub repository of my calculations](https://github.com/richelbilderbeek/soederstroem_et_al_2026)
+
 ### Transmembrane helices are an overlooked source of MHC epitopes (2021)
 
 Bilderbeek, Baranov, van den Bogaart & Bianchi (2021).
@@ -88,13 +101,6 @@ An evaluation of the ELIXIR course evaluation.
 - [GitHub repository](https://github.com/NBISweden/elixir_evaluation_evaluation)
 - [Zenodo](https://doi.org/10.5281/zenodo.14893418)
 - [Poster at a teaching conference](talks.md#poster-improving-the-elixir-training-evaluation-2025-11-13)
-
-### Söderström et al., 2026
-
-My contribution to `[Söderström et al., 2026]`:
-inferring the age, gender and type of Twitter/X profiles.
-
-- [GitHub repository of my calculations](https://github.com/richelbilderbeek/soederstroem_et_al_2026)
 
 ### The effect of mainland dynamics on island biogeography (2022)
 
