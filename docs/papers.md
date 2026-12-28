@@ -130,3 +130,12 @@ Drafts of possible papers, see [Drafts](drafts/README.md):
 - [Email contact to increase attendance](drafts/email_contact_to_increase_attendance/README.md)
 - [AI tutors](drafts/ai_tutors/README.md)
 - [Teaching patterns](https://richelbilderbeek.github.io/teaching_patterns/)
+
+## References
+
+- `[Söderström et al., 2026]`
+  Söderström, J., Holdo, M., Junman, A., & Bilderbeek, R. J. C. (2026).
+  The affective paradox in populist online communities:
+  Emotional capital and emotional liability.
+  International Journal of Comparative Sociology, 0(0).
+  [`https://doi.org/10.1177/00207152261484401`](https://doi.org/10.1177/00207152261484401)
