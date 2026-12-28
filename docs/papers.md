@@ -129,6 +129,7 @@ Drafts of possible papers, see [Drafts](drafts/README.md):
 - [Evaluations using rubrics](drafts/evaluation_using_rubrics/README.md)
 - [Email contact to increase attendance](drafts/email_contact_to_increase_attendance/README.md)
 - [AI tutors](drafts/ai_tutors/README.md)
+- [Improving the ELIXIR evaluation](#improving-the-elixir-evaluation-for-both-management-and-trainers)
 - [Teaching patterns](https://richelbilderbeek.github.io/teaching_patterns/)
 
 ## References
