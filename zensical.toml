@@ -40,6 +40,7 @@ nav = [
     { "Teaching assistant" = "literature_reviews/teaching_assistant/README.md"},
     { "Teaching online" = "literature_reviews/teaching_online/README.md"},
   ]},
+  { "Paper discussions" = "paper_discussions.md"},
   { "Talks and posters" = "talks.md"},
   { "Research software" = "software.md"},
   { "Other writing" = "other_writing.md"},

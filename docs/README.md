@@ -22,6 +22,8 @@ On this website:
 - [Experiments](experiments/README.md): data I analysed, with the code
 - [Literature reviews](literature_reviews/README.md):
   what I found in the academic literature
+- [Paper discussions](paper_discussions.md):
+  papers I discussed at a literature club
 - [Talks and posters](talks.md): presentations about my research
 - [Research software](software.md): the R packages I wrote for my research
 - [Other writing](other_writing.md): blog posts about my research
