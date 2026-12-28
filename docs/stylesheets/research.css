@@ -1,0 +1,152 @@
+/*
+ * Lab notebook style for the 'research' section.
+ *
+ * Fairly subtle: faint graph paper around the page,
+ * a red margin line and the typeface of scientific journals.
+ *
+ * Only used on pages under research/,
+ * which get <body data-section="research">
+ * from docs/javascripts/section.js
+ * (on the combined website: from its section_class.js)
+ */
+
+/* Self-hosted, so no visitor data goes to Google; license in docs/fonts */
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/stix-two-text-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/stix-two-text-latin-400-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/stix-two-text-latin-700-normal.woff2") format("woff2");
+}
+
+body[data-section="research"] {
+  --lab-font: "STIX Two Text", "Times New Roman", serif;
+  --lab-ink: #1d3557;
+  --lab-paper: #ffffff;
+  --lab-desk: #f6f9fb;
+  --lab-grid: rgba(69, 123, 157, 0.13);
+  --lab-margin: rgba(200, 60, 60, 0.45);
+  --lab-rule: #1d3557;
+}
+
+[data-md-color-scheme="slate"] body[data-section="research"],
+body[data-section="research"][data-md-color-scheme="slate"] {
+  --lab-ink: #bcd3e6;
+  --lab-paper: var(--md-default-bg-color);
+  --lab-desk: transparent;
+  --lab-grid: rgba(188, 211, 230, 0.07);
+  --lab-margin: rgba(230, 110, 110, 0.45);
+  --lab-rule: #bcd3e6;
+}
+
+/* Graph paper */
+body[data-section="research"] .md-main {
+  background-color: var(--lab-desk);
+  background-image:
+    linear-gradient(var(--lab-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--lab-grid) 1px, transparent 1px);
+  background-size: 1rem 1rem;
+}
+
+/* The page of the notebook, with its red margin line */
+body[data-section="research"] .md-content__inner {
+  background-color: var(--lab-paper);
+  border-left: 2px solid var(--lab-margin);
+  padding: 0.6rem 1.2rem 1.2rem;
+}
+
+body[data-section="research"] .md-content__inner::before {
+  display: none;
+}
+
+body[data-section="research"] .md-content .md-typeset,
+body[data-section="research"] .md-content.md-typeset {
+  font-family: var(--lab-font);
+  font-size: 0.85rem;
+}
+
+body[data-section="research"] .md-typeset h1,
+body[data-section="research"] .md-typeset h2,
+body[data-section="research"] .md-typeset h3,
+body[data-section="research"] .md-typeset h4 {
+  color: var(--lab-ink);
+  font-family: var(--lab-font);
+  letter-spacing: 0;
+}
+
+body[data-section="research"] .md-typeset h1 a,
+body[data-section="research"] .md-typeset h2 a,
+body[data-section="research"] .md-typeset h3 a,
+body[data-section="research"] .md-typeset h4 a {
+  color: inherit;
+}
+
+body[data-section="research"] .md-typeset h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--lab-rule);
+}
+
+body[data-section="research"] .md-typeset h2 {
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+body[data-section="research"] .md-typeset h3 {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+body[data-section="research"] .md-typeset h4 {
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+/* Tables as in a scientific paper: horizontal rules only */
+body[data-section="research"] .md-typeset table:not([class]) {
+  font-size: 0.75rem;
+  border: none;
+  border-top: 2px solid var(--lab-rule);
+  border-bottom: 2px solid var(--lab-rule);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+body[data-section="research"] .md-typeset table:not([class]) th {
+  font-weight: 700;
+  background: transparent;
+  border-bottom: 1px solid var(--lab-rule);
+}
+
+body[data-section="research"] .md-typeset table:not([class]) td {
+  border-top: none;
+}
+
+/* No white patch behind the title of the sidebar */
+@media screen and (min-width: 76.25em) {
+  body[data-section="research"] .md-nav--primary > .md-nav__title {
+    background: transparent;
+    box-shadow: none;
+  }
+}
