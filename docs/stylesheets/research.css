@@ -1,8 +1,12 @@
 /*
- * Lab notebook style for the 'research' section.
+ * Research style for the 'research' section.
  *
- * Fairly subtle: faint graph paper around the page,
- * a red margin line and the typeface of scientific journals.
+ * Subtle on purpose: the page title has a phylogenetic tree
+ * with its DNA alignment, section titles are clades and
+ * the titles below these are the tips of a branch.
+ * Text and tables look like those in a scientific journal.
+ *
+ * The pictures are made by scripts/create_theme_pictures.py
  *
  * Only used on pages under research/,
  * which get <body data-section="research">
@@ -36,48 +40,28 @@
 }
 
 body[data-section="research"] {
-  --lab-font: "STIX Two Text", "Times New Roman", serif;
-  --lab-ink: #1d3557;
-  --lab-paper: #ffffff;
-  --lab-desk: #f6f9fb;
-  --lab-grid: rgba(69, 123, 157, 0.13);
-  --lab-margin: rgba(200, 60, 60, 0.45);
-  --lab-rule: #1d3557;
+  --research-font: "STIX Two Text", "Times New Roman", serif;
+  --research-ink: #12404f;
+  --research-branch: #2a7f8e;
+  --research-rule: #b9d3d8;
+  --research-paper: #fafcfc;
 }
 
 [data-md-color-scheme="slate"] body[data-section="research"],
 body[data-section="research"][data-md-color-scheme="slate"] {
-  --lab-ink: #bcd3e6;
-  --lab-paper: var(--md-default-bg-color);
-  --lab-desk: transparent;
-  --lab-grid: rgba(188, 211, 230, 0.07);
-  --lab-margin: rgba(230, 110, 110, 0.45);
-  --lab-rule: #bcd3e6;
+  --research-ink: #c3e0e6;
+  --research-branch: #5fb3c1;
+  --research-rule: #35525a;
+  --research-paper: transparent;
 }
 
-/* Graph paper */
 body[data-section="research"] .md-main {
-  background-color: var(--lab-desk);
-  background-image:
-    linear-gradient(var(--lab-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--lab-grid) 1px, transparent 1px);
-  background-size: 1rem 1rem;
-}
-
-/* The page of the notebook, with its red margin line */
-body[data-section="research"] .md-content__inner {
-  background-color: var(--lab-paper);
-  border-left: 2px solid var(--lab-margin);
-  padding: 0.6rem 1.2rem 1.2rem;
-}
-
-body[data-section="research"] .md-content__inner::before {
-  display: none;
+  background-color: var(--research-paper);
 }
 
 body[data-section="research"] .md-content .md-typeset,
 body[data-section="research"] .md-content.md-typeset {
-  font-family: var(--lab-font);
+  font-family: var(--research-font);
   font-size: 0.85rem;
 }
 
@@ -85,8 +69,9 @@ body[data-section="research"] .md-typeset h1,
 body[data-section="research"] .md-typeset h2,
 body[data-section="research"] .md-typeset h3,
 body[data-section="research"] .md-typeset h4 {
-  color: var(--lab-ink);
-  font-family: var(--lab-font);
+  color: var(--research-ink);
+  font-family: var(--research-font);
+  font-weight: 700;
   letter-spacing: 0;
 }
 
@@ -97,37 +82,65 @@ body[data-section="research"] .md-typeset h4 a {
   color: inherit;
 }
 
+/* The page title, next to a phylogenetic tree with its alignment */
 body[data-section="research"] .md-typeset h1 {
-  font-weight: 700;
+  display: flow-root;
+  box-sizing: border-box;
+  min-height: 7rem;
+  margin-bottom: 1.4rem;
+  padding: 1.2rem 17rem 1.2rem 1.4rem;
+  color: #ffffff;
   font-size: 2rem;
   line-height: 1.2;
-  margin-bottom: 1rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 2px solid var(--lab-rule);
+  border-radius: 4px;
+  background:
+    url("../pics/phylogeny.svg") right 0.8rem center / auto 6rem no-repeat,
+    linear-gradient(100deg, #12404f, #1f6473);
 }
 
+/* On a phone, the tree goes below the title */
+@media screen and (max-width: 44.9em) {
+  body[data-section="research"] .md-typeset h1 {
+    padding: 0.9rem 1rem 6.2rem;
+    font-size: 1.6rem;
+    background:
+      url("../pics/phylogeny.svg") left 0.8rem bottom 0.7rem / auto 5rem no-repeat,
+      linear-gradient(100deg, #12404f, #1f6473);
+  }
+}
+
+/* Section titles are clades */
 body[data-section="research"] .md-typeset h2 {
-  font-weight: 700;
   font-size: 1.4rem;
+  line-height: 1.3;
+  padding: 0 0 0.3rem 2.1rem;
+  border-bottom: 1px solid var(--research-rule);
+  background: url("../pics/clade.svg") left 0.15rem / 1.5rem 1.5rem no-repeat;
 }
 
+/* Titles below these are the tips of a branch */
 body[data-section="research"] .md-typeset h3 {
-  font-weight: 700;
   font-size: 1.05rem;
+  padding-left: 2.1rem;
+  background:
+    radial-gradient(circle, var(--research-branch) 0.2rem, transparent 0.23rem)
+      1.15rem 0.45em / 0.5rem 0.5rem no-repeat,
+    linear-gradient(var(--research-branch), var(--research-branch))
+      0 calc(0.45em + 0.2rem) / 1.3rem 2px no-repeat;
 }
 
 body[data-section="research"] .md-typeset h4 {
+  font-size: 1rem;
   font-style: italic;
   font-weight: 400;
-  font-size: 1rem;
 }
 
 /* Tables as in a scientific paper: horizontal rules only */
 body[data-section="research"] .md-typeset table:not([class]) {
   font-size: 0.75rem;
   border: none;
-  border-top: 2px solid var(--lab-rule);
-  border-bottom: 2px solid var(--lab-rule);
+  border-top: 2px solid var(--research-ink);
+  border-bottom: 2px solid var(--research-ink);
   border-radius: 0;
   box-shadow: none;
   background: transparent;
@@ -136,7 +149,7 @@ body[data-section="research"] .md-typeset table:not([class]) {
 body[data-section="research"] .md-typeset table:not([class]) th {
   font-weight: 700;
   background: transparent;
-  border-bottom: 1px solid var(--lab-rule);
+  border-bottom: 1px solid var(--research-ink);
 }
 
 body[data-section="research"] .md-typeset table:not([class]) td {
