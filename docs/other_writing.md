@@ -1,7 +1,7 @@
 # Other writing
 
 Blog posts about my research, with the newest at the top.
-All my other writing is at
+The rest of my writing is at
 [Talks and papers](https://richelbilderbeek.github.io/talks_and_papers/other_writing/).
 
 - 2020-12-01: [rOpenSci blog post: Selecting the Best Phylogenetic Evolutionary Model](https://ropensci.org/blog/2020/12/01/mcbette-selecting-the-best-inference-model/)

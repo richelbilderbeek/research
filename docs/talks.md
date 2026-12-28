@@ -1,7 +1,7 @@
 # Talks and posters
 
 My talks and posters about my research and about Open Science.
-All my talks and posters, including those about teaching, are at
+My other talks and posters, such as those about teaching, are at
 [Talks and papers](https://richelbilderbeek.github.io/talks_and_papers/talks/).
 
 Per category, the newest items are at the top.

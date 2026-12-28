@@ -19,8 +19,7 @@ On this website:
 - [Papers](papers.md): peer-reviewed papers, my PhD thesis,
   preprints and manuscripts
 - [Drafts](drafts/README.md): drafts of possible papers
-- [Experiments](experiments/README.md): data I collected
-  and analysed, with the code
+- [Experiments](experiments/README.md): data I analysed, with the code
 - [Literature reviews](literature_reviews/README.md):
   what I found in the academic literature
 - [Talks and posters](talks.md): presentations about my research

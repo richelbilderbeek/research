@@ -33,6 +33,7 @@ nav = [
     "experiments/README.md",
     { "Counts" = "experiments/counts/README.md"},
     { "Confidence and satisfaction" = "experiments/satisfaction_versus_confidence/README.md"},
+    { "Bastani et al., 2025" = "experiments/bastani_et_al_2025/README.md"},
   ]},
   { "Literature reviews" = [
     "literature_reviews/README.md",
