@@ -16,6 +16,7 @@ This page|Copied from
 [docs/experiments/satisfaction_versus_confidence](docs/experiments/satisfaction_versus_confidence/README.md)|[teaching: docs/data/satisfaction_versus_confidence](https://github.com/richelbilderbeek/teaching/tree/82381dd2e2937b6f9745c4148700c8622ee8111e/docs/data/satisfaction_versus_confidence)
 [docs/literature_reviews](docs/literature_reviews/README.md)|[teaching: docs/literature_review](https://github.com/richelbilderbeek/teaching/tree/82381dd2e2937b6f9745c4148700c8622ee8111e/docs/literature_review)
 [docs/experiments/bastani_et_al_2025](docs/experiments/bastani_et_al_2025/README.md)|[bastani_et_al_2025_data: analysis.md](https://github.com/richelbilderbeek/bastani_et_al_2025_data/blob/main/analysis.md), of which the original is kept
+[docs/papers.md](docs/papers.md), abandoned manuscripts, and [docs/other_writing.md](docs/other_writing.md), BEAST2 guide|[articles: README.md](https://github.com/richelbilderbeek/articles/blob/a61104e2c514d09e1316287c58b7f149875287d1/README.md), copied on 2026-12-29
 
 ## Not copied
 

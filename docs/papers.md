@@ -138,6 +138,14 @@ Drafts of possible papers, see [Drafts](drafts/README.md):
 - [Improving the ELIXIR evaluation](#improving-the-elixir-evaluation-for-both-management-and-trainers)
 - [Teaching patterns](https://richelbilderbeek.github.io/teaching_patterns/)
 
+## Abandoned manuscripts
+
+Here just out of nostalgia:
+
+- [raket](https://github.com/richelbilderbeek/raket_article)
+- daisieme, korter_project, wiritte and distancer:
+  the GitHub repositories of these manuscripts are private
+
 ## References
 
 - `[Söderström et al., 2026]`
