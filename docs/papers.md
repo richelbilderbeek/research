@@ -142,8 +142,16 @@ Drafts of possible papers, see [Drafts](drafts/README.md):
 
 Here just out of nostalgia:
 
-- [raket](https://github.com/richelbilderbeek/raket_article)
-- daisieme, korter_project, wiritte and distancer:
+- [raket](https://github.com/richelbilderbeek/raket_article):
+  'The error in Bayesian phylogenetic inference when speciation is protracted'
+- [wirittte](https://github.com/richelbilderbeek/wirittte_article)
+  (this repository is private):
+  'The error when inferring phylogenies with incipient species
+  by a Birth-Death model'
+- [daisieme](https://github.com/richelbilderbeek/daisieme):
+  the R package about island diversification with mainland extinction.
+  The GitHub repository of the manuscript is private
+- korter_project and distancer:
   the GitHub repositories of these manuscripts are private
 
 ## References
