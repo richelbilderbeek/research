@@ -17,7 +17,7 @@ Package                                                             |What it doe
 [mcbette](https://github.com/richelbilderbeek/mcbette)              |Model comparison using babette                                       |[Paper](https://doi.org/10.21105/joss.02762)
 [pirouette](https://richelbilderbeek.github.io/pirouette/)          |Quantify the impact of an inference model in Bayesian phylogenetics  |[Paper](https://doi.org/10.1111/2041-210X.13514)
 [raket](https://richelbilderbeek.github.io/raket/)                  |Experiment that uses pirouette                                       |.
-[razzo](https://github.com/richelbilderbeek/razzo)                  |Used in [the razzo manuscript](papers.md#razzo-2020)                 |.
+[razzo](https://github.com/richelbilderbeek/razzo)                  |Used in [the razzo manuscript](papers.md#abandoned-manuscripts)      |.
 [tiebeaur](https://richelbilderbeek.github.io/tiebeaur/)            |Create an inference model from a BEAST2 input file                   |.
 [tracerer](https://docs.ropensci.org/tracerer/)                     |Tracer from R: parse and analyse BEAST2 output files                 |.
 

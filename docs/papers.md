@@ -110,16 +110,6 @@ and parameter estimates in island biogeography.
 
 - [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2022.01.13.476210v2.full)
 
-### razzo (2020)
-
-Laudanno, Bilderbeek & Etienne.
-A manuscript about the impact of using a different tree prior
-in Bayesian phylogenetics, part of my PhD thesis.
-
-- [GitHub repository of the manuscript](https://github.com/richelbilderbeek/razzo_article)
-- [GitHub repository of razzo](https://github.com/richelbilderbeek/razzo)
-- [Zenodo](https://doi.org/10.5281/zenodo.3969899)
-
 ### Computer code is vital paradata
 
 Bilderbeek (in preparation).
@@ -142,6 +132,12 @@ Drafts of possible papers, see [Drafts](drafts/README.md):
 
 Here just out of nostalgia:
 
+- [razzo](https://github.com/richelbilderbeek/razzo_article) (2020),
+  by Laudanno, Bilderbeek & Etienne, part of my PhD thesis:
+  'The error in Bayesian phylogenetic reconstruction
+  under diversification dynamics with simultaneous speciation events'.
+  See also [the R package](https://github.com/richelbilderbeek/razzo)
+  and [Zenodo](https://doi.org/10.5281/zenodo.3969899)
 - [raket](https://github.com/richelbilderbeek/raket_article):
   'The error in Bayesian phylogenetic inference when speciation is protracted'
 - [wirittte](https://github.com/richelbilderbeek/wirittte_article)
